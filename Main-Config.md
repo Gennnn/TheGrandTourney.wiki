@@ -1,10 +1,10 @@
 # config.yml
-## Description:
+## Description
 The main config handles the generation grid settings, default player stats, how many days before the tournament, and game start and end parameters.
 
 ***
 
-## General Options:
+## General Options
 
 | Parameter | Description | Data Type | Default |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ The main config handles the generation grid settings, default player stats, how 
 | `end-timer-duration` | How the server will remain open following the end of the game in ticks. | int | `300` |
 | `menu-item-id` | The internal item id of the Player Menu Item. | String | `tgt_menu` | 
 
-## Default Stats Options:
+## Default Stats Options
 
 All stat options should be stored in the configuration sub-section `default-stats:`
 
@@ -46,7 +46,7 @@ All default stats should be of data type float.
 | `luck` | Sets the default base luck.  | `0` |
 | `dosh` | Sets the default starting Dosh in a player's purse.  | `0` |
 
-## Grid Options:
+## Grid Options
 
 Grid options are stored in the main config section, they've just been separated into their own section for convenience.
 
