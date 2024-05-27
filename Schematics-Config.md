@@ -28,7 +28,7 @@ In the above example, the internal name of the schematic is `test_schematic`, wh
 | `district` | The district that this schematic will generate in. Valid options are `a`, `f`, `p`,`s`, and `o`. | String | N/A |
 | `repeatable` | Determines whether this schematic will be able to paste in multiple times. Not recommended for any schematics that have NPCs. | boolean | `false` |
 | `omnidirectional` | Determines whether this schematic has an intended facing, or whether it can be pasted in any direction. Omnidirectional schematics also do not have to be pasted next to roads. | boolean | false |
-| `blacklisted-cells` | Defines cells that this schematic cannot generate inside of. For more info regarding formatting, refer to Grid Options. | String List | N/A |
+| `blacklisted-cells` | Defines cells that this schematic cannot generate inside of. For more info regarding formatting, refer to [Grid Options](https://github.com/Gennnn/TheGrandTourney/wiki/Main-Config#formatting-cell-black-lists). | String List | N/A |
 | `road-tier` | Used for road schematics. Valid values are `BACKROAD`, `NORMAL`, and `HIGHWAY` | String | `NORMAL` |
 | `road-type` | Used for road and river schematics. Defines what connection conditions this schematic will be pasted under. Valid values are `UNI`, `CURVE`, `STRAIGHT`, `TRI`, and `QUAD`. For more information, refer to Rivers and Roads. | String | `UNI` |
 
