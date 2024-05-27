@@ -2,4 +2,5 @@
 
 ## Configs
 [Main Config (config.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Main-Config)
+[Dungeons Config](https://github.com/Gennnn/TheGrandTourney/wiki/Dungeons-Config)
 
