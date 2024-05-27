@@ -77,7 +77,6 @@ blacklisted-cells:
     - entry2
     - entry3
     - (and so on...)
-
 ```
 
 Valid ways to format are as follows:
