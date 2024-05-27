@@ -68,6 +68,78 @@ Grid options are stored in the main config section, they've just been separated 
 | `ocean-fishing-min-z` | The minimum z-coordinate before any fishing in water will draw from the ocean fishing-zone. | int | `-46` |
 | `ocean-fishing-max-z` | The maximum z-coordinate before any fishing in water will draw from the ocean fishing-zone. | int | `-960` |
 
+### Formatting cell black-lists
+Entries should be added under `blacklisted-cells` like so:
+
+```
+blacklisted-cells:
+    - entry1
+    - entry2
+    - entry3
+    - (and so on...)
+
+```
+
+Valid ways to format are as follows:
+
+* Use x,z to blacklist a cell at the given coordinate.
+
+* You can append \> (greater than) or \< (less than) to the front of either or both coordinates to get all cells that are greater/less than that value.
+```
+- <10,5
+- 8,>190
+- >10,<10
+```
+* You can also use x/z = [an integer] to blacklist all cells at the specified x or z coordinate.
+```
+- z = 64
+- x = 1
+```
+
+## Example
+
+```
+default-stats:
+    health: 100
+    defense: 0
+    damage: 0
+    crit-damage: 50
+    speed: 100
+    crit-chance: 30
+    stamina: 100
+    ability-damage: 0
+    health-regen: 100 
+    stamina-regen: 0
+    fishing-speed: 0
+    lure: 0
+
+day-length: 600
+night-length: 300
+days-before-tournament: 3
+tournament-games: 10
+auto-start-time: 90
+min-players: 4
+end-timer-duration: 400
+menu-item-id: tgt_menu
+    
+blacklisted-cells:
+    - z = 64
+side-roads-per-district: 4
+side-roads-noise-scale: 0.09
+back-roads-per-district: 10
+back-roads-noise-scale: 0.11
+rivers: 5
+rivers-noise-scale: 0.07
+map-size: 200
+start-x: 12
+start-y: 64
+start-z: -13
+ocean-fishing-min-x: 11
+ocean-fishing-min-z: -1012
+ocean-fishing-max-x: 1012
+ocean-fishing-max-z: -11
+```
+
 
 
 
