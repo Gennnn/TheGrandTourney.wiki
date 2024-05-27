@@ -5,3 +5,5 @@
 
 [Dungeons Config (dungeons.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Dungeons-Config)
 
+[Schematics Config (schematics.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Schematics-Config)
+
