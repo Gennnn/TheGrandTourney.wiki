@@ -35,7 +35,7 @@ cool_apple:
 | `unique` | Determines whether this item will be assigned a UUID, making it unstackable. | boolean | false |
 | `enchanted` | Determines whether this item will have the enchant glint. | boolean | `false` |
 | `ability-scaling` | Sets the factor that a player's Vigor stat will affect ability damage. | float | `0.2` |
-| type-requirement | The skill type that is required to use this item. Refer to Stats for valid names. | String | N/A |
+| type-requirement | The skill type that is required to use this item. Refer to [https://github.com/Gennnn/TheGrandTourney/wiki/Skills](Skills) for valid names. | String | N/A |
 | level-requirement | The level that a player must have of the specified skill type to use this item. | int | `1` |
 | color | The color used for this item, using hexadecimal format. Only applies to leather armor and potions. | String | N/A |
 | head-texture | The texture used for this item, as a Base64 texture String. Only applies to player heads. | String | N/A | 
@@ -49,7 +49,7 @@ The internal name of a is defined as it's parent item's internal name, plus " re
 | Parameter | Description | Data Type | Default |
 | --- | --- | --- | --- |
 | `name` | The display name of this recipe. | String | N/A |
-| `type` | Defines the crafting skill that will be used to create this item. Valid options are the names of any Crafting Skills. | String | N/A |
+| `type` | Defines the crafting skill that will be used to create this item. Valid options are the names of any [https://github.com/Gennnn/TheGrandTourney/wiki/Skills#crafting-skills](Crafting Skills). | String | N/A |
 | `time-limit` | The time limit before the player will fail this craft in seconds. | int | `60` |
 | `crafting-score` | The total amount of crafting score needed to complete this craft. For more information on crafting score, refer to Crafts. | int | `100` |
 | `crafting-score-per-task` | The amount of crafting score to complete each task during the craft. Should be a factor of crafting score for best results. | int | `20` |
