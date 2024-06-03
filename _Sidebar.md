@@ -1,5 +1,9 @@
 ## [Home](https://github.com/Gennnn/TheGrandTourney/wiki)
 
+## Mechanics
+
+[Skills](https://github.com/Gennnn/TheGrandTourney/wiki/Skills)
+
 ## Configs
 [Main Config (config.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Main-Config)
 
