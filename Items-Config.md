@@ -60,6 +60,10 @@ The internal name of a is defined as it's parent item's internal name, plus " re
 | `components` | The internal name and quantity of items that are consumed when making this craft. Format is: `[item name] [quantity]` | String List | N/A |
 
 
+## Lore Sections
+
+Item Lore is divided into two sections, the `stat-block` section, and the `ability-block` section. The stat block section is used for all simple stat modifications by having the item equipped. Stat changes should be formatted as `[Stat Name]: (+/-)[Value]`. An example of a valid stat String is `&7Strength: &a+20`.
+
 
 ## Example
 
