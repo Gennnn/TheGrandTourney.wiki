@@ -7,3 +7,5 @@
 
 [Schematics Config (schematics.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Schematics-Config)
 
+[Items Config (items.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config)
+
