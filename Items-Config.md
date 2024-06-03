@@ -46,6 +46,8 @@ cool_apple:
 
 The internal name of a is defined as it's parent item's internal name, plus " recipe".
 
+| Parameter | Description | Data Type | Default |
+| --- | --- | --- | --- |
 | `name` | The display name of this recipe. | String | N/A |
 | `type` | Defines the crafting skill that will be used to create this item. Valid options are the names of any Crafting Skills. | String | N/A |
 | `time-limit` | The time limit before the player will fail this craft in seconds. | int | `60` |
