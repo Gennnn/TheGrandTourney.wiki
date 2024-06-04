@@ -19,7 +19,7 @@ The dungeons.yml file handles the configuration of dungeons and their rooms, rew
 | Parameter | Description | Data Type | Default |
 | --- | --- | --- | --- |
 | `goal` | Defines what type of room this is. Valid options are `thru`, `collection`, and `slayer`. | String | `thru` |
-| `to-progress` | The internal name of the [item](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config) or mob that counts towards this room's `quantity` counter to unlock the door. | String | N/A |
+| `to-progress` | The internal name of the [item](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config) or [mob](https://github.com/Gennnn/TheGrandTourney/wiki/Mobs-Config) that counts towards this room's `quantity` counter to unlock the door. | String | N/A |
 | `quantity` | The number of items that a player needs to collect, or monsters they need to slay, in order to progress to unlock the door to the next room. | int | `1` |
 | `prevent-abilities` | Whether item abilities should be disabled in this room. | boolean | `false` |
 | `door-closed-by-default` | Determines whether the door will be closed by default. Only usable on `thru` rooms. | boolean | `true` |
