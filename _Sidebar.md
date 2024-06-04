@@ -15,5 +15,5 @@
 
 [Mobs Config (mobs.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Mobs-Config)
 
-[Spawners Config](https://github.com/Gennnn/TheGrandTourney/wiki/Spawners-Config)
+[Spawners Config (spawners.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Spawners-Config)
 
