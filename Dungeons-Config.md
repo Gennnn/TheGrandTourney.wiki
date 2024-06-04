@@ -8,7 +8,7 @@ The dungeons.yml file handles the configuration of dungeons and their rooms, rew
 
 | Parameter | Description | Data Type | Default |
 | --- | --- | --- | --- |
-| `key` | Internal name for the item that acts as a key to the front door of this dungeon. | String | N/A |
+| `key` | Internal name for the [item](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config) that acts as a key to the front door of this dungeon. | String | N/A |
 | `door-material` | Material name for the block that will make up the front door of this dungeon.  | String (Material) | `obsidian` |
 | `enter-text` | Text that will appear in front of the door to indicate what a player needs for the door to open. Supports color codes using '&' | String | N/A |
 | `open-radius` | How close a player must be standing to the door with the key item in their inventory for the door to open. | int | `5` |
@@ -19,7 +19,7 @@ The dungeons.yml file handles the configuration of dungeons and their rooms, rew
 | Parameter | Description | Data Type | Default |
 | --- | --- | --- | --- |
 | `goal` | Defines what type of room this is. Valid options are `thru`, `collection`, and `slayer`. | String | `thru` |
-| `to-progress` | The internal name of the item or mob that counts towards this room's `quantity` counter to unlock the door. | String | N/A |
+| `to-progress` | The internal name of the [item](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config) or mob that counts towards this room's `quantity` counter to unlock the door. | String | N/A |
 | `quantity` | The number of items that a player needs to collect, or monsters they need to slay, in order to progress to unlock the door to the next room. | int | `1` |
 | `prevent-abilities` | Whether item abilities should be disabled in this room. | boolean | `false` |
 | `door-closed-by-default` | Determines whether the door will be closed by default. Only usable on `thru` rooms. | boolean | `true` |
