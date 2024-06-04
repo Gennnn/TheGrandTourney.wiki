@@ -13,3 +13,5 @@
 
 [Items Config (items.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Items-Config)
 
+[Mobs Config (mobs.yml)](https://github.com/Gennnn/TheGrandTourney/wiki/Mobs-Config)
+
