@@ -62,7 +62,13 @@ The internal name of a is defined as it's parent item's internal name, plus " re
 
 ## Lore Sections
 
-Item Lore is divided into two sections, the `stat-block` section, and the `ability-block` section. The stat block section is used for all simple stat modifications by having the item equipped. Stat changes should be formatted as `[Stat Name]: (+/-)[Value]`. An example of a valid stat String is `&7Strength: &a+20`.
+Item Lore is divided into two sections, the `stat-block` section, and the `ability-block` section.
+
+### Stat Block
+The stat block section is used for all simple stat modifications by having the item equipped. Stat changes should be formatted as `[Stat Name]: (+/-)[Value]`. An example of a valid stat String is `&7Strength: &a+20` or `&7Speed: &c-10`
+
+###Ability Block
+The ability block is used to store any information about the item including flavor text and details about abilities. You can use `%ad:[base damage]` to have the amount of damage that is caused by a weapon's ability update based on ability damage scaling. An example would be `%ad:100`, which would display as `100 Damage` by default.
 
 
 ## Example
